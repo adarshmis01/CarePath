@@ -1,6 +1,9 @@
 # Reviewed releases only. Do not force-add patient records, logs or local audits.
 /*
 !/.gitignore
+!/.dockerignore
+!/Dockerfile
+!/render.yaml
 !/CASE_STUDY.md
 !/README.md
 !/pyproject.toml
@@ -9,6 +12,7 @@
 /backend/*
 !/backend/__init__.py
 !/backend/main.py
+!/backend/portfolio.py
 !/frontend/
 /frontend/*
 !/frontend/README.md
@@ -23,12 +27,14 @@
 !/frontend/src/
 /frontend/src/*
 !/frontend/src/App.tsx
+!/frontend/src/PortfolioApp.tsx
 !/frontend/src/main.tsx
 !/frontend/src/style.css
 !/frontend/src/vite-env.d.ts
 !/tests/
 /tests/*
 !/tests/test_api.py
+!/tests/test_portfolio.py
 
 # Hard exclusions, including within future allowlisted folders.
 .env*

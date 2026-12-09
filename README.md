@@ -20,6 +20,12 @@ It keeps case operations in a versioned SQLite database, stores curated policy p
 - Review append-only audit events and workspace integration status.
 - Switch between light and dark appearance.
 
+## Public portfolio deployment
+
+The free Render blueprint serves a separate, read-only public mode from one web service. It uses synthetic cases and the walkthrough keeps checklist changes in memory in the browser. It provides an official CMS reference for context, not a coverage, clinical, or compliance determination. The deployment does not load existing databases or write records, and it has no payer or EHR integration or paid API dependency.
+
+The Docker image builds the UI with the public mode enabled and serves it from the isolated FastAPI app. Render checks /api/health and rebuilds on pushes to main. The free web service may sleep after inactivity.
+
 ## Local setup
 
 Requirements: Python 3.14+, `uv`, and Node.js with npm.
