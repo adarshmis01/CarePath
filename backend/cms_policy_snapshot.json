@@ -1,0 +1,53 @@
+{
+  "publisher": "Centers for Medicare & Medicaid Services",
+  "source_title": "DMEPOS Prior Authorization Operational Guide",
+  "guide_date": "2026-09-02",
+  "verified_on": "2026-12-09",
+  "scope": "Selected Medicare fee-for-service DMEPOS entries; not an exhaustive list.",
+  "entries": [
+    {
+      "code": "K0823",
+      "title": "Group 2 power wheelchair",
+      "category": "Power mobility",
+      "nationwide_from": "2018-09-01",
+      "section": "7.1-7.2",
+      "pages": [
+        15,
+        38
+      ],
+      "summary": "CMS lists a written order before delivery and a face-to-face exam in the power mobility documentation section. Review the complete source for other applicable records.",
+      "keywords": "power mobility chair wheelchair WOPD face to face F2F encounter exam documentation",
+      "url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/DMEPOS/Downloads/Operational-Guide-for-DMEPOS-PA-current.pdf#page=15"
+    },
+    {
+      "code": "E0194",
+      "title": "Air-fluidized bed",
+      "category": "Pressure-reducing support surfaces",
+      "nationwide_from": "2026-10-28",
+      "section": "9.1-9.2",
+      "pages": [
+        17,
+        18,
+        41
+      ],
+      "summary": "The pressure-surface section flags E0194 for a written order before delivery. CMS also discusses supporting medical-record documentation.",
+      "keywords": "air fluidized bed support surface pressure WOPD SWO order",
+      "url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/DMEPOS/Downloads/Operational-Guide-for-DMEPOS-PA-current.pdf#page=17"
+    },
+    {
+      "code": "E0277",
+      "title": "Powered pressure-reducing air mattress",
+      "category": "Pressure-reducing support surfaces",
+      "nationwide_from": "2019-10-21",
+      "section": "9.1-9.2",
+      "pages": [
+        17,
+        18,
+        41
+      ],
+      "summary": "The pressure-surface section lists a standard written order and supporting medical-record documentation for the request package.",
+      "keywords": "air mattress powered pressure reducing support surface SWO written order",
+      "url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/DMEPOS/Downloads/Operational-Guide-for-DMEPOS-PA-current.pdf#page=17"
+    }
+  ]
+}

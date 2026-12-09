@@ -16,3 +16,4 @@
 !frontend/public/case-study.html
 !backend/
 !backend/portfolio.py
+!backend/cms_policy_snapshot.json

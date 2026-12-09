@@ -22,7 +22,7 @@ It keeps case operations in a versioned SQLite database, stores curated policy p
 
 ## Public portfolio deployment
 
-The free Render blueprint serves a separate, read-only public mode from one web service. It uses synthetic cases and the walkthrough keeps checklist changes in memory in the browser. It provides an official CMS reference for context, not a coverage, clinical, or compliance determination. The deployment does not load existing databases or write records, and it has no payer or EHR integration or paid API dependency.
+The free Render blueprint serves a separate, read-only public mode from one web service. It uses synthetic cases and the walkthrough keeps checklist changes in memory in the browser. It ships an attributed, dated CMS policy snapshot with three selected Medicare fee-for-service DMEPOS codes. Look up a code or equipment term using SQLite FTS5, then see source pages and the nationwide implementation date. The snapshot is curated, not an exhaustive or live rules feed. A stateless API calculates readiness from synthetic checklist IDs; no user data is written. The deployment does not load existing databases and has no payer, EHR, or paid API dependency.
 
 The Docker image builds the UI with the public mode enabled and serves it from the isolated FastAPI app. Render checks /api/health and rebuilds on pushes to main. The free web service may sleep after inactivity.
 

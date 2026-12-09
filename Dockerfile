@@ -12,7 +12,7 @@ FROM python:3.14-slim
 WORKDIR /app
 RUN pip install --no-cache-dir fastapi==0.165.2 uvicorn==0.56.0 \
     && useradd --create-home --uid 10001 appuser
-COPY backend/portfolio.py ./backend/
+COPY backend/portfolio.py backend/cms_policy_snapshot.json ./backend/
 COPY --from=frontend /build/dist ./frontend/dist
 ENV PORT=10000 PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
 USER appuser
